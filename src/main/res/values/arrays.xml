@@ -1,0 +1,1 @@
+<resources><string name="app_description">Blocks Bluetooth media controls</string><string-array name="xposed_scope"><item>com.android.bluetooth</item></string-array></resources>
